@@ -1,6 +1,6 @@
 # SWMEF
 
-Core implementation for *Support-weighted multilag evidence fusion for steganalysis of short compressed speech at low embedding rates*.
+Core implementation for *Support-weighted multilag evidence fusion for QIM steganalysis of compressed speech at low embedding rates*.
 
 SWMEF combines support-weighted local codeword counts, common and difference frequency scores, and three-time evidence into 68 features. A linear SVM scores each segment.
 
